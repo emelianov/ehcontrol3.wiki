@@ -1,0 +1,21 @@
+#global.xml
+```xml
+<ctrl>
+<config>
+<name>ehcontrol Master</name>
+<ip>192.168.0.88</ip>
+<mask>255.255.255.0</mask>
+<gw>192.168.0.1</gw>
+<dns>192.168.0.1</dns>
+<ap>0</ap>
+<ssid>SSID</ssid>
+<ssidpass>PASSWORD</ssidpass>
+<syslog>192.168.0.3</syslog>
+<ntps>pool1.ntp.org</ntps>
+<timezone>5</timezone>
+<pull>192.168.0.90</pull>
+<push>192.168.0.91</push>
+<pin1wire>5</pin1wire>
+</config>
+</ctrl>
+```
