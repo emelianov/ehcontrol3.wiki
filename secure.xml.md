@@ -1,0 +1,12 @@
+#secure.xml
+```xml
+<ctrl>
+<secure>
+<admin>admin</admin>
+<adminpass>password3</adminpass>
+<ssid>SSID</ssid>
+<ssidpass>PASSWORD</ssidpass>
+<protect>secure.xml</protect>
+</secure>
+</ctrl>
+```
