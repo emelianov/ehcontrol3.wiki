@@ -1,4 +1,23 @@
 #global.xml
+Parameter | Description | Default
+----------|-------------|---------
+name      | Visible name of controller | ehcontrol
+ip        | IP address of controller | 192.168.30.124
+mask      | Network mask | 255.255.255.0
+gw        | Default gateway | 192.168.30.3
+dns       | IP address of DNS | 192.168.30.3
+ap        | <not implemented> Act as Wireless Access Point (1) or Wireless client (0) | 0
+ssid      | Access Point SSID | empty
+ssidpass  | Access Point password | empty
+syslog    | <not implemented> IP address of syslog server | 0.0.0.0
+ntps      | Name of NTP server | pool1.ntp.org
+timezone  | Local time zone offset | 5
+pull      | IP address of pull partner | empty list
+push      | <not implemented> IP address of receiver push partner | empty list
+accept    | <not implemented> IP address of sender push partner | empty list
+pin1wire  | 1-Wire gpio pin number | 5
+
+###*Example:*
 ```xml
 <ctrl>
 <config>
