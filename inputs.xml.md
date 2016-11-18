@@ -1,6 +1,11 @@
 #inputs.xml
 ```xml
 <inputs>
+<i2c>
+<address>63</address>
+<init>0</init>
+<base>100</base>
+</i2c>
 <input>
 <pin>16</pin><name>D0</name><gid>1200</gid>
 <inverse>0</inverse>
