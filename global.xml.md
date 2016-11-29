@@ -14,7 +14,7 @@ timezone  | Local time zone offset | 5
 pull      | IP address of pull partner | empty list
 push      | `not implemented` IP address of receiver push partner | empty list
 accept    | `not implemented` IP address of sender push partner | empty list
-pin1wire  | 1-Wire gpio pin number | 5
+pin1wire  | 1-Wire gpio pin number | 12
 feature   | Sub-section
 sensors   | Enable(1) /Disable(0) 1-wire temperature sensors | 0
 lcd       | Enable(1) /Disable(0) I2C LCD display | 0
