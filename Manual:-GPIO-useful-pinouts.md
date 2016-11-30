@@ -9,7 +9,7 @@ D4  | 2  | ESP LED
 D5  | 14 | SPI CLK
 D6  | 12 | SPI MISO
 D7  | 13 | SPI MOSI
-D8  | 15 | SIP SS
+D8  | 15 | SPI SS
 D9  | 3  | RX
 D10 | 1  | TX
 D11 | 9  |
