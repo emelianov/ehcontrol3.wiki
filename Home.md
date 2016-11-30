@@ -2,6 +2,7 @@
 ESP8266-based Home automation solution
 
 *Warning: Stable release is recommended for production use.*
+
 *Note: As firmware rewrites configuration files when saving parameters all formatting You've made manualy may be lost.*
 
 ###What's new and fixed in 2016.4
