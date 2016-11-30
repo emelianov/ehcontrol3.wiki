@@ -3,8 +3,11 @@ ESP8266-based Home automation solution
 
 *Warning: Stable release is recommended for production use.*
 
-###What's new in 2016.4
+###What's new and fixed in 2016.4
 * I2C GPIO extension support
 * LCD output configuration via lcd.xml
 * Heater temperature web-control implementation
 * Heater control functon improvments
+* Enable/disable required features via config
+* Moved some previousely precompiled parameters to config files
+* Fixed board hang on reboot
