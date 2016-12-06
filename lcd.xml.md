@@ -1,7 +1,7 @@
 #lcd.xml
 Parameter  | Description | Default
 -----------|-------------|---------
-address    | I2C device address | 63
+address    | I2C device address | 37
 width      | LCD Width (chars) | 16
 height     | LCD Heigth | 2
 sleeptime  | LCD update cycle time (mS) | 4000
