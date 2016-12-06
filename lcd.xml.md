@@ -6,7 +6,7 @@ width      | LCD Width (chars) | 16
 height     | LCD Heigth | 2
 sleeptime  | LCD update cycle time (mS) | 4000
 blinktime  | LCD blink-off cykle time (mS) | 750
-block      | LCD output block section | N/A
+block      | Sub-section |
 block\col  | Position: column | 0
 block\row  | Position: row | 0
 block\type | Type: clock|temp|text | text
