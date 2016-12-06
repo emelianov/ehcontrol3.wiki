@@ -3,13 +3,15 @@ Parameter | Description | Default
 ----------|-------------|---------
 address   | I2C device address | 63
 init      | Init wrod for extender | 0
-base      | `Hard-coded` Start number for pins | 2
+base      | `Hard-coded` Start number for pins | 100
 sleeptime | Input query cycle time (mS) | 4000
 input     | Sub-section |
-pin       | pin number | 0
+pin       | pin number or A0| 0
 name      | pin name | 0
 gid       | pin global id | 0
 inverse   | Inverse(1)/Normal(0) operation | 0
+high      | `For A0 only` Gisteresis high level | 1000
+low       | `For A0 only` Gisteresis low level | 500
 
 ```xml
 <inputs>
