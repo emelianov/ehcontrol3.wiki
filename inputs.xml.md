@@ -1,4 +1,16 @@
 #inputs.xml
+Parameter | Description | Default
+----------|-------------|---------
+address   | I2C device address | 63
+init      | Init wrod for extender | 0
+base      | `Hard-coded Start number for pins | 2
+sleeptime | Input query cycle time (mS) | 4000
+input     | Sub-section |
+pin       | pin number | 0
+name      | pin name | 0
+gid       | pin global id | 0
+inverse   | Inverse(1)|Normel(0) operation | 0
+
 ```xml
 <inputs>
 <i2c>
