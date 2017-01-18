@@ -11,7 +11,7 @@ block\col  | Position: column | 0
 block\row  | Position: row | 0
 block\type | Type: clock/temp/text | text
 block\index| Temperature sensor index  | 0
-block\text | Text|Blink filler | "_____"
+block\text | Text|Blink filler | " --- "
 
 ```xml
 <lcd>
