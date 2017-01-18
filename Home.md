@@ -14,3 +14,11 @@ ESP8266-based Home automation solution
 * Enable/disable required features via config
 * Moved some previousely precompiled parameters to config files
 * Fixed board hang on reboot
+
+###What's going to be nearly
+* Ability to disable network activity LED
+* Startup procedure refactoring
+* Heater control additional settings
+* Simple thermostat implementation
+* Smart alarm based on accelerometer monitoring *EXPERIMENTAL*
+* WS2812 light control *EXPERIMANTAL*
