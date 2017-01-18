@@ -16,6 +16,7 @@ push      | `not implemented` IP address of receiver push partner | empty list
 accept    | `not implemented` IP address of sender push partner | empty list
 pin1wire  | 1-Wire gpio pin number | 12
 feature   | Sub-section
+led       | `not implemented` Enable(1) /Disable(0) Network activity LED | 1
 sensors   | Enable(1) /Disable(0) 1-wire temperature sensors | 0
 lcd       | Enable(1) /Disable(0) I2C LCD display | 0
 partners  | Enable(1) /Disable(0) Interaction with remote devices | 0
