@@ -20,5 +20,5 @@ ESP8266-based Home automation solution
 * Startup procedure refactoring
 * Heater control additional settings
 * Simple thermostat implementation
-* Smart Alarm based on accelerometer monitoring *EXPERIMENTAL*
-* WS2812 light control *EXPERIMANTAL*
+* Smart Alarm based on accelerometer monitoring `EXPERIMENTAL`
+* WS2812 light control `EXPERIMANTAL`
