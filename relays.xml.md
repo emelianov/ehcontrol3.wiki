@@ -1,3 +1,19 @@
+#relays.xml
+Parameter  | Description | Default
+-----------|-------------|---------
+relay      | Relay Sub-section |
+relay\pin  | GPIO pin (ESP or GPIP Extension) | 1
+relay\name | Name (Used nowhere) | ""
+relay\gid  | ID | 0 (Not set)
+relay\inverse | Use inverse (1) on direct (0) logic | 0
+-----------|-------------|----------
+relay\t0   | Sub-section |
+relay\t1   | Position: column | 0
+relay\t2   | Position: row | 0
+realy\t3   | Type: clock/temp/text | text
+block\index| Temperature sensor index  | 0
+block\text | Text|Blink filler | "_____"
+
 ```
 <relays>
 <relay>
