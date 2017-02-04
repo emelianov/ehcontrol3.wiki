@@ -10,7 +10,7 @@ D5  | 14 | SPI CLK
 D6  | 12 | SPI MISO
 D7  | 13 | SPI MOSI
 D8  | 15 | SPI SS
-D9  | 3  | RX
+D9  | 3  | RX / I2S
 D10 | 1  | TX
 D11 | 9  |
 D12 | 10 |
