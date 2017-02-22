@@ -15,10 +15,13 @@ ESP8266-based Home automation solution
 * Moved some previousely precompiled parameters to config files
 * Fixed board hang on reboot
 
-###What's going to be in 2016.5
+###What's going to be in 2017.1
+* Interrupt-driven Inputs processing
 * Ability to disable network activity LED
 * Startup procedure refactoring
+* Configuration files processing refactoring
 * Heater control additional settings
 * Simple thermostat implementation
-* Smart Alarm based on accelerometer monitoring `EXPERIMENTAL`
+* Using ADXL345 Accelerometer as control interface
+* Counter and frequency-meter
 * WS2812 light control `EXPERIMANTAL`
