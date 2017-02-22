@@ -6,10 +6,10 @@ relay\pin  | GPIO pin (ESP or GPIP Extension) | 1
 relay\name | Name (Used nowhere) | ""
 relay\gid  | ID | 0 (Not set)
 relay\inverse | Use inverse (1) on direct (0) logic | 0
-relay\t0   | Normal mode temperature (Default Normal mode temperature for Burner) | 20
-relay\t1   | Alternative mode temperature (Default Eco mode temperature for Burner) | 20
-relay\t2   | Eco mode temperature (Idle temperature for Burner) | 20
-realy\t3   | Reserved (Alarm temperature for Burner) | 20
+relay\t0   | Normal mode temperature \| Burner: Default Normal mode temperature | 20
+relay\t1   | Alternative mode temperature \| Burner: Default Eco mode temperature | 20
+relay\t2   | Eco mode temperature \| Burner: Idle temperature | 20
+realy\t3   | Reserved \| Burner: Alarm temperature | 20
 relay\ton  | Alternative mode start time (minutes from midnight) | 0
 relay\toff | Alternative mode end time (minutes from midnight) | 360
 t          | Temperature curve Sub-section (8 entries maximum) |
