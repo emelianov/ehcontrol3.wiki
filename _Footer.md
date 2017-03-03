@@ -1,0 +1,1 @@
+*&copy;2016, Alexander Emelianov (a.m.emelianov@gmail.com)*
