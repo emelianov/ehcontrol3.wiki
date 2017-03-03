@@ -2,7 +2,7 @@
 
 Configuration files
 
-*[global.xml](https://github.com/emelianov/ehcontrol3/wiki/global.xml)
+* [global.xml](https://github.com/emelianov/ehcontrol3/wiki/global.xml)
 
 *[secure.xml](https://github.com/emelianov/ehcontrol3/wiki/secure.xml)
 
