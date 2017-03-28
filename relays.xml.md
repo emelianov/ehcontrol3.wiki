@@ -1,4 +1,5 @@
 #relays.xml
+
 Parameter  | Description | Default
 -----------|-------------|---------
 relay      | Relay Sub-section (4 entries: Burner, Zone1, Zone2, Floor Zone)|
