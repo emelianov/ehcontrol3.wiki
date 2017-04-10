@@ -1,4 +1,5 @@
-#global.xml
+# global.xml
+
 Parameter | Description | Default
 ----------|-------------|---------
 name      | Visible name of controller | ehcontrol
@@ -23,7 +24,7 @@ partners  | Enable(1) /Disable(0) Interaction with remote devices | 0
 heater    | Enable(1) /Disable(0) Heater control | 0
 ap        | Act as Wireless Access Point (1) or Wireless client (0) | 0
 
-###*Example:*
+### *Example:*
 ```xml
 <ctrl>
 <config>
