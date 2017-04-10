@@ -1,4 +1,5 @@
 #NodeMCU 1.0
+
 PIN | GPIO | Function
 ----|------|----------
 D0  | 16 | MCU LED / RESET
@@ -16,6 +17,7 @@ D11 | 9  |
 D12 | 10 |
 
 #LCD I2C to GPIO board
+
 PIN | GPIO
 ----|------
 1 | GRND
