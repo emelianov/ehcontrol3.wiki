@@ -1,4 +1,4 @@
-#NodeMCU 1.0
+# NodeMCU 1.0
 
 PIN | GPIO | Function
 ----|------|----------
@@ -16,7 +16,7 @@ D10 | 1  | TX
 D11 | 9  |
 D12 | 10 |
 
-#LCD I2C to GPIO board
+# LCD I2C to GPIO board
 
 PIN | GPIO
 ----|------
