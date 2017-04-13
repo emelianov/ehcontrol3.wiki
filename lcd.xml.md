@@ -1,4 +1,5 @@
-#lcd.xml
+# lcd.xml
+
 Parameter  | Description | Default
 -----------|-------------|---------
 address    | I2C device address | 37
