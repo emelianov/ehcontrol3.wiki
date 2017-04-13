@@ -1,4 +1,5 @@
-#inputs.xml
+# inputs.xml
+
 Parameter | Description | Default
 ----------|-------------|---------
 address   | I2C device address | 63
