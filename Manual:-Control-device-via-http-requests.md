@@ -1,4 +1,4 @@
-#List of commands
+# List of commands
 
 URL | Action | Password-protected
 ----|------- |--------------------
