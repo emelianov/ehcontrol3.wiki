@@ -1,4 +1,5 @@
-#sensors.xml
+# sensors.xml
+
 Parameter | Description | Default
 ----------|-------------|--------
 id        | 1-Wire device id | 0000000000000000
