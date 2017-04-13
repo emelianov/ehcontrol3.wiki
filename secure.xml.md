@@ -1,4 +1,4 @@
-#secure.xml
+# secure.xml
 Note: Values specified in `secure.xml` overrides ssid and ssidpass from `global.xml`.
 
 Parameter | Description | Default
